@@ -11,28 +11,28 @@ You're so preoccupied with the fact that you **can** delegate to an agent that [
 
 Is this why you've just sent me an absolutely gigantic wall of AI-generated text in response to my simple "hey, do you know why just this error started occurring?" question I slacked you?
 
-## Why is this fundamentally stupid ?
+## Why this is fundamentally stupid
 
 Two simple, straightforward reasons.
 
-One, if you have access to a "genie in a bottle" that you can ask any question to, then it stands to reason that I do too. Couldn't I have chosen to ask this question to Claude or Gemini myself ? The fact that I have not implies that I care less about what some pile of linear algebra cares to say, and more about what YOU, my human colleague has to say. I'm interested in YOUR opinion, that's why I asked you.
+One, if you have access to a "genie in a bottle" that you can ask any question to, then it stands to reason that I do too. Couldn't I have chosen to ask this question to Claude or Gemini myself ? The fact that I have not implies that I care less about what some pile of linear algebra cares to say, and more about what YOU, my human colleague has to say. I'm interested in YOUR opinion, that's why I asked you, you big dummy.
 
-Two, you're making ME work HARDER. Studies show time and time again that LLMs aren't [reducing the amount of work to be done](https://medium.com/@LeftSaidTim/the-law-of-conservation-of-problems-3277d0e3570b), they're simply shifting it towards validation and verifying their behaviour ([which becomes a bottleneck](https://hbr.org/2026/10/ai-is-making-verification-the-bottleneck-for-companies)). All I wanted was for you to think for a few seconds and weigh in with your opinion, but you couldn't even do that, could you ? Instead you had to do the laziest thing possible and ask a pile of linear algebra to do it for you. Good job, go have a cookie. Wait, no -- I'm sorry, there are no cookies for losers.
+Two, you're making ME work HARDER. Studies show time and time again that LLMs aren't [reducing the amount of work to be done](https://medium.com/@LeftSaidTim/the-law-of-conservation-of-problems-3277d0e3570b), they're simply shifting it towards validation and verifying their behaviour ([which then becomes a bottleneck](https://hbr.org/2026/10/ai-is-making-verification-the-bottleneck-for-companies)). All I wanted was for you to think for a few seconds and weigh in with your opinion, but you couldn't even do that, could you ? Instead you had to do the laziest thing possible and ask a pile of linear algebra to do it for you. Good job, go have a cookie. Wait, no -- I'm sorry, there are no cookies for losers.
 
-It's as though we learned nothing from the brain-drain and economic fragility that America has suffered after it outsourced its manufacturing jobs and know-how in the 1990s. What do we honestly expect is going to happen if we outsource thinking, that we'll suddenly become enlightened ? I can't imagine a more sure-fire way of ruining ourselves and our planet than to outsource how we solve our local problems.
+It's as though we learned nothing from the brain-drain and economic fragility that America has suffered after it outsourced its manufacturing jobs and know-how in the 1990s. What do we honestly expect is going to happen if we outsource thinking -- that we'll suddenly become enlightened ? I can't imagine a more sure-fire way of ruining ourselves and our planet than to outsource how we solve our own problems.
 
 ## Why this leads to conflict
 
-Look you lame coward, if you aren't even going to think for yourself and you insist on burying your head in the sand, couldn't you at least be honest with yourself ? Couldn't you at least muster an honest reply of "I'm not sure, let me know what you learn." instead of pretending you actually were doing anything valuable by copying and pasting text back and forth ? 
+Look you lame coward, if you aren't even going to think for yourself and you insist on burying your head in the sand, couldn't you at least be honest with yourself ? Couldn't you at least muster an honest reply of "I'm not sure, let me know what you learn" instead of pretending you actually were doing anything more valuable than blindly copying and pasting text back and forth ? 
 
-Deep in my heart, I enjoy talking to other people. It's enjoyable to learn what makes them tick, what they love, what they fear, to see how I might help them, and to solve problems together. Some of my best experiences in life have been solving problems collaboratively. I've spent MANY 40 hour weeks pair programming with people in 9 countries, and there is always something new and delightful to learn or share when you're working together on a problem. Putting our heads together and coming up with something new often results in solutions better than what either I or my colleague had in mind initially. There is real joy to be had in working together with a tight-knit team on some of the most difficult problems.
+Deep in my heart, I enjoy talking to other people. It's rewarding to learn what makes them tick, what they love, what they fear, to see how I might help them, and to solve problems together. Some of my best experiences in life have been solving problems collaboratively. I've spent MANY 40 hour weeks pair programming (over 15 years with and in over 9 countries) and there is always something new and delightful to learn or share when you're working together on a problem. Putting our heads together and coming up with something *new* often results in solutions better than what either I or my colleague had in mind initially. There is real joy to be had in working together with a tight-knit team on a difficult problem.
 
-There is no such joy to be had in reading the heaping pile of text that someone else's LLM generated. Now I have two problems, to whit : 
+There is no such joy to be had in reading the heaping pile of text that someone else's LLM generated. Now that you've sent me your dogshit pile of ~burnt tokens~ clanker response I have two problems, to whit : 
 
 - I need to tease out the relevant parts of your response from all the other bullshit surrounding it
 - I need to verify whether your agent gave me something useful or if it's just a gold-wrapped turd
 
-[Brevity is the soul of wit](https://nosweatshakespeare.com/quotes/famous/brevity-is-the-soul-of-wit/), and I'll take a short "I dunno" over Claude taking a massive dump in our team chat any day of the week.
+[Brevity is the soul of wit](https://nosweatshakespeare.com/quotes/famous/brevity-is-the-soul-of-wit/) and I'll take a short "I dunno" over Claude taking a massive dump in our team chat any day of the week.
 
 ## Aren't you afraid of outsourcing your thinking ?
 
@@ -40,7 +40,7 @@ You're making yourself dumber. Full stop.
 
 We've known for over a year that [regular usage of AI for common tasks leads to cognitive decline](https://www.media.mit.edu/publications/your-brain-on-chatgpt/).
 
-MIT buries the lede here, here is the relevant quote :
+MIT buries the lede, here is the relevant quote :
 
 > While LLMs offer immediate convenience, our findings highlight potential cognitive costs. Over four months, **LLM users consistently underperformed at neural, linguistic, and behavioral levels**. These results raise concerns about the long-term educational implications of LLM reliance and underscore the need for deeper inquiry into AI's role in learning.
 
@@ -52,7 +52,7 @@ The Dead Kennedys best expressed this flavour of American obsession with conveni
 
 Well fuck that, I'd rather have some [more friction](https://www.joeteo.com/blog/good-friction-bad-friction) over the convenience of an answer I can't trust.
 
-## But MY team uses AI correctly ...
+## ... but but but MY team uses AI correctly !!!
 
 Don't @ me. I don't care whether a tool can be used correctly or not, everyone knows that tools have utility. No one is out here asking whether hammers are useful, but we are asking why you might be using one when another tool would be more appropriate.
 
