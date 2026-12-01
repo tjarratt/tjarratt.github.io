@@ -1,10 +1,10 @@
 +++
 date = '2026-11-28T11:18:21+01:00'
 draft = true
-title = 'I WILL Piledrive you if you send me me a wall of AI-generated text'
+title = 'I WILL piledrive you if you send me a wall of AI-generated text'
 +++
 
-# I WILL Piledrive you if you send me me a wall of AI-generated text
+# I WILL piledrive you if you send me a wall of AI-generated text
 
 I get it, you're so excited about the new capabilities of these frontier models that you cannot help yourself but use AI for every single task. 
 You're so preoccupied with the fact that you **can** delegate to an agent that [you aren't thinking about whether you should](https://www.youtube.com/watch?v=_oNgyUAEv0Q).
