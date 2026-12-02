@@ -5,14 +5,16 @@
 
   <article id=blog>
     <h3>All Posts</h3>
-    <ul class="blog-posts">
-      {{ range .Pages }}
-      <li>
-        <a href="{{ .Page.Permalink }}">{{ .Title }}</a>
-      </li>
-      {{ else }}
-      <li>This page unintentionally left blank.</li>
-      {{ end }}
-    </ul>
+    <div id=article-chrome>
+      <ul id=all-posts>
+        {{ range .Pages }}
+        <li>
+          <a href="{{ .Page.Permalink }}">{{ .Title }}</a>
+        </li>
+        {{ else }}
+        <li>This page unintentionally left blank.</li>
+        {{ end }}
+      </ul>
+    </div>
   </article>
 {{ end }}

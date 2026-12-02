@@ -11,6 +11,22 @@ article#blog {
   color: #53535B;
 }
 
+#all-posts {
+  list-style: none;
+}
+
+#all-posts li {
+  margin: 10px 0px;
+}
+
+#all-posts li a {
+  color: blue;
+}
+
+#all-posts li a:visited {
+  color: purple;
+}
+
 #article-chrome>.gradient {
   position: relative;
   height: 7px;
