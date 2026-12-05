@@ -101,3 +101,7 @@ img#bunbun {
 
   z-index: -1;
 }
+
+a.easteregg {
+  text-decoration-line: none;
+}
